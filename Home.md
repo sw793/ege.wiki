@@ -1,1 +1,1 @@
-Welcome to the ege wiki!
+Welcome to the ege wiki! Страницы справа >>>
